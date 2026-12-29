@@ -1,5 +1,6 @@
 async function fetchUser() {
     try {
+        alert("Fetching  Srudent data")
         const response = await fetch("file.json");
 
         const data = await response.json();
@@ -23,8 +24,9 @@ async function fetchUser() {
 
 
     } catch (err) {
+        alert("Data fetching faild")
         console.log(err);
     }
 }
 
-fetchUser()
+document.getElementById("load").addEventListener("click", fetchUser);
