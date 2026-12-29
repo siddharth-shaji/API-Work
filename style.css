@@ -1,0 +1,20 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+}
+#info{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap:20px;
+}
+#info div{
+    background-color: aliceblue;
+    width: 210px;
+    padding:20px;
+}
+#info div h2{
+    color: rgb(24, 28, 206);
+    padding-bottom :10px;
+}
